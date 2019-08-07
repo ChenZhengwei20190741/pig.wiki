@@ -3,5 +3,6 @@
 ---
 本次只作为github的初步使用练习>
 `print "hello world!”`
+
 `printf("hello world");`
 
